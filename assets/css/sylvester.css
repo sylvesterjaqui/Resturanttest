@@ -1,0 +1,98 @@
+.carousel-container {
+  width: 100%; /* Reduced width */
+  max-width: 300px; /* Further reduced max-width */
+  margin: 40px auto;
+  position: relative;
+  text-align: center;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-slides {
+  display: flex;
+  width: 600%; /* This remains the same */
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+  flex: 1 0 100%;
+  position: relative;
+  background-color: #3c2a3e;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  max-height: 120px; /* Further reduced max-height */
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-slide .info {
+  padding: 8px;
+  text-align: left;
+  color: #fff;
+}
+
+.carousel-slide h3 {
+  margin: 0;
+  font-size: 14px; /* Reduced font size */
+}
+
+.carousel-slide p {
+  margin: 5px 0 0;
+  font-size: 11px; /* Reduced font size */
+  color: #bbb;
+}
+
+/* Radio buttons */
+.carousel input {
+  display: none;
+}
+
+/* Positioning slides based on the radio input */
+#slide1:checked ~ .carousel-slides {
+  transform: translateX(0%);
+}
+#slide2:checked ~ .carousel-slides {
+  transform: translateX(-100%);
+}
+#slide3:checked ~ .carousel-slides {
+  transform: translateX(-200%);
+}
+#slide4:checked ~ .carousel-slides {
+  transform: translateX(-300%);
+}
+#slide5:checked ~ .carousel-slides {
+  transform: translateX(-400%);
+}
+#slide6:checked ~ .carousel-slides {
+  transform: translateX(-500%);
+}
+
+/* Navigation dots */
+.carousel-nav {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+}
+
+.nav-dot {
+  width: 15px;
+  height: 15px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.nav-dot:hover {
+  background-color: rgba(242, 8, 8, 0.8);
+}
